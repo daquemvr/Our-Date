@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8f5">
+  <meta name="description" content="Cedepot - a little invitation for a simple date.">
+  <title>Cedepot | A Little Date Invitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">CEDEPOT</div>
+    <span class="top-note">Made just for you</span>
+  </header>
+
+  <main>
+    <section class="panel" id="invitation" aria-labelledby="invite-title">
+      <div class="copy">
+        <p class="eyebrow">One little question</p>
+        <h1 id="invite-title">December 25,<br><em>ikaw at ako?</em></h1>
+        <p class="intro">
+          Pwede ka bang sumama sa'kin sa isang simpleng date? <br>Wala namang pressure, promise. <br>Just a little invitation for a happy heart.
+        </p>
+        <div class="date-label">December 25 </div>
+        <div class="buttons">
+          <button class="button button-primary" id="yes-button" type="button">Yes, tara!</button>
+          <button class="button button-secondary" id="no-button" type="button">No, thank you</button>
+        </div>
+        <p class="note" id="invite-note" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="art" aria-hidden="true">
+        <span class="halo"></span>
+        <div class="postcard">
+          <span class="postcard-label">ANO G?</span>
+          <p class="postcard-title">A date<br>with you.</p>
+          <p class="postcard-foot">December 25 </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-wrap" id="quiz" aria-live="polite" hidden>
+      <div class="quiz-card">
+        <div class="quiz-top">
+          <p class="step-label">Let's plan our date</p>
+          <span class="progress-copy" id="progress-copy">Question 1 of 5</span>
+        </div>
+        <div class="progress" role="progressbar" aria-label="Date-planning progress" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <p class="eyebrow" id="question-kicker">First things first</p>
+        <h2 id="question-title" tabindex="-1"></h2>
+        <p class="question-hint" id="question-hint"></p>
+        <div class="options" id="options"></div>
+        <div class="quiz-actions">
+          <button class="text-button" id="back-button" type="button">Back</button>
+          <button class="button button-primary" id="next-button" type="button" disabled>Next</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="complete-card" id="complete" aria-labelledby="complete-title" hidden>
+      <p class="eyebrow">It's a date!</p>
+      <h2 class="complete-title" id="complete-title" tabindex="-1">Our little plan, <em>made with love.</em></h2>
+      <p class="intro">December 25 is looking pretty special already. Here's the date you dreamed up - can't wait to make it a happy one together.</p>
+      <div class="summary" id="summary"></div>
+      <button class="button button-secondary" id="edit-button" type="button">Change my answers</button>
+    </section>
+  </main>
+
+  <footer>A simple date, a happy heart. No pressure - just an invitation.</footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
+
